@@ -1,6 +1,7 @@
 import type { ReactElement } from 'react'
 
-import type { Track } from './types'
+import type { Track } from '../types'
+import './StepSequencer.css'
 
 export interface StepSequencerProps {
   tracks: readonly Track[]

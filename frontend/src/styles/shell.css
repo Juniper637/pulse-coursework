@@ -1,0 +1,38 @@
+.app-shell { max-width: 1440px; margin: auto; padding: 0 42px; }
+.app-header { height: 88px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #343b31; }
+.brand { font-size: 20px; font-weight: 800; letter-spacing: -.04em; text-decoration: none; color: #eef5e5; display: flex; align-items: center; gap: 10px; }
+.transport { display: flex; align-items: center; gap: 28px; background: #222920; padding: 18px; border: 1px solid #3c4735; border-radius: 9px; margin-bottom: 22px; }
+.play-button { padding: 13px 24px; min-width: 140px; border: 0; background: #b6f36c; color: #19210f; font-weight: 700; border-radius: 5px; }
+.play-button.is-playing { background: #e9c074; }
+.tempo { display: flex; gap: 12px; align-items: center; color: #9ba68f; font-size: 9px; letter-spacing: .1em; }
+.tempo input { width: 64px; padding: 7px 3px; font-size: 22px; font-family: monospace; color: #f1f5e8; background: transparent; border: 0; border-bottom: 1px solid #566449; }
+.position { padding-left: 28px; border-left: 1px solid #3d4735; display: grid; gap: 4px; }
+.position small { font-size: 8px; letter-spacing: .1em; color: #9ba68f; }
+.position strong { font: 20px monospace; }
+.position strong span { color: #78876d; font-size: 14px; }
+.transport-note { margin-left: auto; color: #9aa58c; font-size: 10px; }
+.notice { min-height: 48px; padding: 13px 16px; border: 1px solid #3d4934; background: #222a1e; border-radius: 6px; color: #afc09e; font-size: 12px; line-height: 1.7; overflow-wrap: anywhere; }
+.app-footer { display: flex; justify-content: space-between; gap: 20px; padding: 16px 0 30px; font-size: 9px; line-height: 1.8; color: #78886c; }
+.main-nav { display: flex; gap: 6px; flex-wrap: wrap; }
+.main-nav a {
+  color: #cad4c2;
+  padding: 6px 12px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+.main-nav a:hover, .main-nav a[aria-current="page"] { background: #303d29; color: #d9ffb6; }
+
+@media (max-width: 1000px) {
+  .app-shell { padding: 0 20px; }
+  .transport { gap: 16px; }
+  .transport-note { display: none; }
+}
+
+@media (max-width: 700px) {
+  .app-shell { padding: 0 12px; }
+  .app-header { min-height: 66px; height: auto; flex-wrap: wrap; padding: 12px 0; gap: 10px; }
+  .transport { flex-wrap: wrap; gap: 12px; }
+  .play-button { min-width: 112px; padding: 12px; }
+  .tempo { gap: 7px; }
+  .position { padding-left: 12px; }
+}

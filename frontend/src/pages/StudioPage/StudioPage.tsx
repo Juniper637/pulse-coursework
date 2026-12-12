@@ -2,10 +2,11 @@ import type { ReactElement } from 'react'
 
 import { StepSequencer } from '@pulse/ui'
 
-import { SoundLibrary } from '../components/SoundLibrary'
-import { MAX_TRACKS, STEP_COUNT } from '../model'
+import { SoundLibrary } from '../../components/SoundLibrary/SoundLibrary'
+import { MAX_TRACKS, STEP_COUNT } from '../../model'
 
-import type { Studio } from '../useStudio'
+import type { Studio } from '../../useStudio'
+import './StudioPage.css'
 
 export function StudioPage({ studio }: { studio: Studio }): ReactElement {
   const { tracks, selectedTrackId, setSelectedTrackId, playingStep, changeTrack, addTrack, clearPattern, readyToExport, exporting, busy, exportBar } = studio
@@ -31,7 +32,7 @@ export function StudioPage({ studio }: { studio: Studio }): ReactElement {
             onToggleMute={(id) => changeTrack(id, (track) => ({ ...track, muted: !track.muted }))}
             onToggleSolo={(id) => changeTrack(id, (track) => ({ ...track, solo: !track.solo }))}
           />
-          <div className="rack-footer">
+          <div className="panel-actions">
             <button disabled={tracks.length >= MAX_TRACKS} onClick={addTrack}>+ Добавить канал</button>
             <button onClick={clearPattern}>Очистить ритм</button>
             <button className="export-button" disabled={!readyToExport || exporting || busy} onClick={() => { void exportBar() }}>{exporting ? 'Экспорт…' : 'Скачать WAV'}</button>

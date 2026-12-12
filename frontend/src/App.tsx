@@ -2,9 +2,10 @@ import { type ReactElement } from 'react'
 
 import { NavLink, Route, Routes } from 'react-router-dom'
 
-import { ProjectsPage } from './pages/ProjectsPage'
-import { SoundsPage } from './pages/SoundsPage'
-import { StudioPage } from './pages/StudioPage'
+import { NotFoundPage } from './pages/NotFoundPage/NotFoundPage'
+import { ProjectsPage } from './pages/ProjectsPage/ProjectsPage'
+import { SoundsPage } from './pages/SoundsPage/SoundsPage'
+import { StudioPage } from './pages/StudioPage/StudioPage'
 import { useStudio } from './useStudio'
 
 export function App(): ReactElement {
@@ -38,7 +39,7 @@ export function App(): ReactElement {
           <Route path="/" element={<StudioPage studio={studio} />} />
           <Route path="/sounds" element={<SoundsPage studio={studio} />} />
           <Route path="/projects" element={<ProjectsPage studio={studio} />} />
-          <Route path="*" element={<><h1>Страница не найдена</h1><NavLink to="/">Вернуться в студию</NavLink></>} />
+          <Route path="*" element={<NotFoundPage />} />
         </Routes>
         <p className="notice" role="status" aria-label="Состояние приложения" aria-live="polite">{notice}</p>
         <footer className="app-footer">Свой сэмпл можно использовать и экспортировать до обновления вкладки.</footer>

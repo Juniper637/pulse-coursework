@@ -1,0 +1,2 @@
+.channel-picker { display: flex; gap: 10px 16px; flex-wrap: wrap; align-items: center; margin-bottom: 18px; }
+.channel-picker select { background: #222920; color: inherit; border: 1px solid #647b4d; border-radius: 5px; padding: 8px; font: inherit; }

@@ -3,7 +3,7 @@ export default {
   transform: { '^.+\\.tsx?$': ['ts-jest', { tsconfig: { jsx: 'react-jsx', module: 'CommonJS', esModuleInterop: true } }] },
   moduleNameMapper: { '\\.css$': 'identity-obj-proxy' },
   setupFilesAfterEnv: ['<rootDir>/src/setupTests.ts'],
-  collectCoverageFrom: ['src/StepSequencer.tsx', 'src/SoundBrowser.tsx'],
+  collectCoverageFrom: ['src/StepSequencer/StepSequencer.tsx', 'src/SoundBrowser/SoundBrowser.tsx'],
   coverageDirectory: 'coverage',
   coverageThreshold: { global: { statements: 90, branches: 90, functions: 90, lines: 90 } }
 }

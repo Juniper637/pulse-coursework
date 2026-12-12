@@ -5,7 +5,7 @@ import userEvent from '@testing-library/user-event'
 import { StepSequencer } from './StepSequencer'
 
 import type { StepSequencerProps } from './StepSequencer'
-import type { Track } from './types'
+import type { Track } from '../types'
 
 const kick: Track = { id: 'kick', name: 'Kick', soundId: null, steps: [true, false], muted: false, solo: false, volume: 80 }
 

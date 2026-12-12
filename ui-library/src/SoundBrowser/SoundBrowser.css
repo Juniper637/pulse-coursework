@@ -1,0 +1,13 @@
+.sound-search { display: grid; gap: 8px; font-size: 11px; color: #a6afa5; }
+.sound-search input { width: 100%; padding: 11px; border-radius: 5px; border: 1px solid #3a4239; background: #181d18; color: #edf2e7; }
+.sound-count { font-size: 10px; color: #879081; line-height: 1.6; margin: 12px 0; }
+.sound-list { list-style: none; padding: 0; margin: 0; max-height: 440px; overflow-y: auto; }
+.sound-list li { display: flex; align-items: center; border: 1px solid transparent; border-bottom-color: #30372e; border-radius: 4px; }
+.sound-list li.sound-selected { border-color: #607d41; background: #2c3826; }
+.preview-button { flex-shrink: 0; width: 35px; height: 40px; border: 0; background: transparent; color: #b6f36c; }
+.sound-name { min-width: 0; flex: 1; text-align: left; overflow-wrap: anywhere; padding: 12px 6px; color: #e6ecdd; background: transparent; border: 0; font-size: 12px; }
+.ui-empty { color: #949f90; font-size: 13px; line-height: 1.8; padding: 18px 4px; }
+.sound-browser button:disabled { opacity: .4; cursor: wait; }
+.sound-name small { display: block; font-size: 9px; color: #9bb582; margin-top: 5px; }
+.sound-browser button { cursor: pointer; font-family: inherit; }
+.sound-browser button:focus-visible, .sound-browser input:focus-visible { outline: 2px solid #f2bd67; outline-offset: 3px; }

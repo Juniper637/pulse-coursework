@@ -1,8 +1,9 @@
 import type { ReactElement } from 'react'
 
-import { SoundLibrary } from '../components/SoundLibrary'
+import { SoundLibrary } from '../../components/SoundLibrary/SoundLibrary'
 
-import type { Studio } from '../useStudio'
+import type { Studio } from '../../useStudio'
+import './SoundsPage.css'
 
 export function SoundsPage({ studio }: { studio: Studio }): ReactElement {
   const { selectedTrackId, setSelectedTrackId, tracks } = studio

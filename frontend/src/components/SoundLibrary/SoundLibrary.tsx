@@ -2,7 +2,8 @@ import type { ReactElement } from 'react'
 
 import { SoundBrowser } from '@pulse/ui'
 
-import type { Studio } from '../useStudio'
+import type { Studio } from '../../useStudio'
+import './SoundLibrary.css'
 
 export function SoundLibrary({ studio }: { studio: Studio }): ReactElement {
   const { busy, starting, upload, sounds, selectedTrack, selectSound, preview } = studio

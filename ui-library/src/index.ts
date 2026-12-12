@@ -1,7 +1,5 @@
-export { StepSequencer } from './StepSequencer'
-export { SoundBrowser } from './SoundBrowser'
-export type { StepSequencerProps } from './StepSequencer'
-export type { SoundBrowserProps } from './SoundBrowser'
+export { StepSequencer } from './StepSequencer/StepSequencer'
+export { SoundBrowser } from './SoundBrowser/SoundBrowser'
+export type { StepSequencerProps } from './StepSequencer/StepSequencer'
+export type { SoundBrowserProps } from './SoundBrowser/SoundBrowser'
 export type { Sound, Track } from './types'
-
-import './style.css'

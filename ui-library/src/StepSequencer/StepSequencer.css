@@ -17,20 +17,9 @@
 .channel-switches { display: flex; gap: 5px; }
 .channel-switches button { width: 34px; height: 30px; border: 1px solid #454e44; background: #2a302a; border-radius: 4px; color: #aab5a7; }
 .channel-switches button[aria-pressed=true] { color: #11160d; background: #b6f36c; border-color: #b6f36c; }
-.sound-search { display: grid; gap: 8px; font-size: 11px; color: #a6afa5; }
-.sound-search input { width: 100%; padding: 11px; border-radius: 5px; border: 1px solid #3a4239; background: #181d18; color: #edf2e7; }
-.sound-count { font-size: 10px; color: #879081; line-height: 1.6; margin: 12px 0; }
-.sound-list { list-style: none; padding: 0; margin: 0; max-height: 440px; overflow-y: auto; }
-.sound-list li { display: flex; align-items: center; border: 1px solid transparent; border-bottom-color: #30372e; border-radius: 4px; }
-.sound-list li.sound-selected { border-color: #607d41; background: #2c3826; }
-.preview-button { flex-shrink: 0; width: 35px; height: 40px; border: 0; background: transparent; color: #b6f36c; }
-.sound-name { min-width: 0; flex: 1; text-align: left; overflow-wrap: anywhere; padding: 12px 6px; color: #e6ecdd; background: transparent; border: 0; font-size: 12px; }
-.ui-empty { color: #949f90; font-size: 13px; line-height: 1.8; padding: 18px 4px; }
-.sequencer button, .sound-browser button { cursor: pointer; font-family: inherit; }
-.sequencer button:focus-visible, .sound-browser button:focus-visible, .sound-browser input:focus-visible { outline: 2px solid #f2bd67; outline-offset: 3px; }
-.sound-browser button:disabled { opacity: .4; cursor: wait; }
 .channel-controls { display: grid; gap: 8px; }
 .channel-volume { display: flex; align-items: center; gap: 7px; }
 .channel-volume input { width: 85px; min-width: 0; accent-color: #b6f36c; cursor: pointer; }
 .channel-volume output { min-width: 32px; color: #bfceb0; font: 10px monospace; text-align: right; }
-.sound-name small { display: block; font-size: 9px; color: #9bb582; margin-top: 5px; }
+.sequencer button { cursor: pointer; font-family: inherit; }
+.sequencer button:focus-visible { outline: 2px solid #f2bd67; outline-offset: 3px; }

@@ -1,7 +1,8 @@
 import { useState } from 'react'
 import type { ReactElement } from 'react'
 
-import type { Sound } from './types'
+import type { Sound } from '../types'
+import './SoundBrowser.css'
 
 export interface SoundBrowserProps {
   sounds: readonly Sound[]
